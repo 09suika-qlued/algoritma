@@ -6,6 +6,27 @@
     "configurations": [
         {
             "type": "java",
+            "name": "PolaJmaPasir",
+            "request": "launch",
+            "mainClass": "PolaJmaPasir",
+            "projectName": "tugas-rekap_1fd6940c"
+        },
+        {
+            "type": "java",
+            "name": "PolaAngka",
+            "request": "launch",
+            "mainClass": "PolaAngka",
+            "projectName": "tugas-rekap_1fd6940c"
+        },
+        {
+            "type": "java",
+            "name": "Jadwallab",
+            "request": "launch",
+            "mainClass": "Jadwallab",
+            "projectName": "tugas-rekap_1fd6940c"
+        },
+        {
+            "type": "java",
             "name": "urutanNilai",
             "request": "launch",
             "mainClass": "urutanNilai",
